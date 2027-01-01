@@ -1,7 +1,7 @@
 // StickerGo offline app shell. Only cache the five static program assets.
 // User photos, storage data, and external AI sites are never cached by this worker.
 const PREFIX = 'stickergo-shell-' + self.registration.scope + '-';
-const CACHE = PREFIX + 'v0.14-20270101';
+const CACHE = PREFIX + 'v0.15-20270101';
 const SCOPE = new URL(self.registration.scope);
 const asset = name => new URL(name, SCOPE).href;
 const HOME = asset('index.html');
